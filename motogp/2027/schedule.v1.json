@@ -1,0 +1,1029 @@
+{
+  "event_name": {
+    "01fp1": "Free Practice 1",
+    "02p": "Practice",
+    "03fp2": "Free Practice 2",
+    "04q1": "Qualifying 1",
+    "05q2": "Qualifying 2",
+    "06s": "Sprint",
+    "07wu": "Warm Up",
+    "08r": "Race"
+  },
+  "rounds": [
+    {
+      "code": "01",
+      "events": [
+        {
+          "code": "01fp1",
+          "date_time_utc": "2027-03-05T03:45:00Z",
+          "duration": 45
+        },
+        {
+          "code": "02p",
+          "date_time_utc": "2027-03-05T08:00:00Z",
+          "duration": 60
+        },
+        {
+          "code": "03fp2",
+          "date_time_utc": "2027-03-06T03:10:00Z",
+          "duration": 30
+        },
+        {
+          "code": "04q1",
+          "date_time_utc": "2027-03-06T03:50:00Z",
+          "duration": 15
+        },
+        {
+          "code": "05q2",
+          "date_time_utc": "2027-03-06T04:15:00Z",
+          "duration": 15
+        },
+        {
+          "code": "06s",
+          "date_time_utc": "2027-03-06T08:00:00Z",
+          "duration": 20
+        },
+        {
+          "code": "07wu",
+          "date_time_utc": "2027-03-07T02:40:00Z",
+          "duration": 10
+        },
+        {
+          "code": "08r",
+          "date_time_utc": "2027-03-07T07:00:00Z",
+          "duration": 40
+        }
+      ],
+      "name": "Grand Prix of Thailand"
+    },
+    {
+      "code": "02",
+      "events": [
+        {
+          "code": "01fp1",
+          "date_time_utc": "2027-03-12T07:45:00Z",
+          "duration": 45
+        },
+        {
+          "code": "02p",
+          "date_time_utc": "2027-03-12T12:00:00Z",
+          "duration": 60
+        },
+        {
+          "code": "03fp2",
+          "date_time_utc": "2027-03-13T07:10:00Z",
+          "duration": 30
+        },
+        {
+          "code": "04q1",
+          "date_time_utc": "2027-03-13T07:50:00Z",
+          "duration": 15
+        },
+        {
+          "code": "05q2",
+          "date_time_utc": "2027-03-13T08:15:00Z",
+          "duration": 15
+        },
+        {
+          "code": "06s",
+          "date_time_utc": "2027-03-13T12:00:00Z",
+          "duration": 20
+        },
+        {
+          "code": "07wu",
+          "date_time_utc": "2027-03-14T06:40:00Z",
+          "duration": 10
+        },
+        {
+          "code": "08r",
+          "date_time_utc": "2027-03-14T11:00:00Z",
+          "duration": 40
+        }
+      ],
+      "name": "Grand Prix of Qatar"
+    },
+    {
+      "code": "03",
+      "events": [
+        {
+          "code": "01fp1",
+          "date_time_utc": "2027-04-02T13:45:00Z",
+          "duration": 45
+        },
+        {
+          "code": "02p",
+          "date_time_utc": "2027-04-02T18:00:00Z",
+          "duration": 60
+        },
+        {
+          "code": "03fp2",
+          "date_time_utc": "2027-04-03T13:10:00Z",
+          "duration": 30
+        },
+        {
+          "code": "04q1",
+          "date_time_utc": "2027-04-03T13:50:00Z",
+          "duration": 15
+        },
+        {
+          "code": "05q2",
+          "date_time_utc": "2027-04-03T14:15:00Z",
+          "duration": 15
+        },
+        {
+          "code": "06s",
+          "date_time_utc": "2027-04-03T18:00:00Z",
+          "duration": 20
+        },
+        {
+          "code": "07wu",
+          "date_time_utc": "2027-04-04T12:40:00Z",
+          "duration": 10
+        },
+        {
+          "code": "08r",
+          "date_time_utc": "2027-04-04T17:00:00Z",
+          "duration": 40
+        }
+      ],
+      "name": "Grand Prix of Brazil"
+    },
+    {
+      "code": "04",
+      "events": [
+        {
+          "code": "01fp1",
+          "date_time_utc": "2027-04-09T13:45:00Z",
+          "duration": 45
+        },
+        {
+          "code": "02p",
+          "date_time_utc": "2027-04-09T18:00:00Z",
+          "duration": 60
+        },
+        {
+          "code": "03fp2",
+          "date_time_utc": "2027-04-10T13:10:00Z",
+          "duration": 30
+        },
+        {
+          "code": "04q1",
+          "date_time_utc": "2027-04-10T13:50:00Z",
+          "duration": 15
+        },
+        {
+          "code": "05q2",
+          "date_time_utc": "2027-04-10T14:15:00Z",
+          "duration": 15
+        },
+        {
+          "code": "06s",
+          "date_time_utc": "2027-04-10T18:00:00Z",
+          "duration": 20
+        },
+        {
+          "code": "07wu",
+          "date_time_utc": "2027-04-11T12:40:00Z",
+          "duration": 10
+        },
+        {
+          "code": "08r",
+          "date_time_utc": "2027-04-11T17:00:00Z",
+          "duration": 40
+        }
+      ],
+      "name": "Grand Prix of Argentina"
+    },
+    {
+      "code": "05",
+      "events": [
+        {
+          "code": "01fp1",
+          "date_time_utc": "2027-04-23T15:45:00Z",
+          "duration": 45
+        },
+        {
+          "code": "02p",
+          "date_time_utc": "2027-04-23T20:00:00Z",
+          "duration": 60
+        },
+        {
+          "code": "03fp2",
+          "date_time_utc": "2027-04-24T15:10:00Z",
+          "duration": 30
+        },
+        {
+          "code": "04q1",
+          "date_time_utc": "2027-04-24T15:50:00Z",
+          "duration": 15
+        },
+        {
+          "code": "05q2",
+          "date_time_utc": "2027-04-24T16:15:00Z",
+          "duration": 15
+        },
+        {
+          "code": "06s",
+          "date_time_utc": "2027-04-24T20:00:00Z",
+          "duration": 20
+        },
+        {
+          "code": "07wu",
+          "date_time_utc": "2027-04-25T14:40:00Z",
+          "duration": 10
+        },
+        {
+          "code": "08r",
+          "date_time_utc": "2027-04-25T19:00:00Z",
+          "duration": 40
+        }
+      ],
+      "name": "Grand Prix of the United States"
+    },
+    {
+      "code": "06",
+      "events": [
+        {
+          "code": "01fp1",
+          "date_time_utc": "2027-05-07T08:45:00Z",
+          "duration": 45
+        },
+        {
+          "code": "02p",
+          "date_time_utc": "2027-05-07T13:00:00Z",
+          "duration": 60
+        },
+        {
+          "code": "03fp2",
+          "date_time_utc": "2027-05-08T08:10:00Z",
+          "duration": 30
+        },
+        {
+          "code": "04q1",
+          "date_time_utc": "2027-05-08T08:50:00Z",
+          "duration": 15
+        },
+        {
+          "code": "05q2",
+          "date_time_utc": "2027-05-08T09:15:00Z",
+          "duration": 15
+        },
+        {
+          "code": "06s",
+          "date_time_utc": "2027-05-08T13:00:00Z",
+          "duration": 20
+        },
+        {
+          "code": "07wu",
+          "date_time_utc": "2027-05-09T07:40:00Z",
+          "duration": 10
+        },
+        {
+          "code": "08r",
+          "date_time_utc": "2027-05-09T12:00:00Z",
+          "duration": 40
+        }
+      ],
+      "name": "Grand Prix of Spain"
+    },
+    {
+      "code": "07",
+      "events": [
+        {
+          "code": "01fp1",
+          "date_time_utc": "2027-05-14T08:45:00Z",
+          "duration": 45
+        },
+        {
+          "code": "02p",
+          "date_time_utc": "2027-05-14T13:00:00Z",
+          "duration": 60
+        },
+        {
+          "code": "03fp2",
+          "date_time_utc": "2027-05-15T08:10:00Z",
+          "duration": 30
+        },
+        {
+          "code": "04q1",
+          "date_time_utc": "2027-05-15T08:50:00Z",
+          "duration": 15
+        },
+        {
+          "code": "05q2",
+          "date_time_utc": "2027-05-15T09:15:00Z",
+          "duration": 15
+        },
+        {
+          "code": "06s",
+          "date_time_utc": "2027-05-15T13:00:00Z",
+          "duration": 20
+        },
+        {
+          "code": "07wu",
+          "date_time_utc": "2027-05-16T07:40:00Z",
+          "duration": 10
+        },
+        {
+          "code": "08r",
+          "date_time_utc": "2027-05-16T12:00:00Z",
+          "duration": 40
+        }
+      ],
+      "name": "Grand Prix of France"
+    },
+    {
+      "code": "08",
+      "events": [
+        {
+          "code": "01fp1",
+          "date_time_utc": "2027-05-28T08:45:00Z",
+          "duration": 45
+        },
+        {
+          "code": "02p",
+          "date_time_utc": "2027-05-28T13:00:00Z",
+          "duration": 60
+        },
+        {
+          "code": "03fp2",
+          "date_time_utc": "2027-05-29T08:10:00Z",
+          "duration": 30
+        },
+        {
+          "code": "04q1",
+          "date_time_utc": "2027-05-29T08:50:00Z",
+          "duration": 15
+        },
+        {
+          "code": "05q2",
+          "date_time_utc": "2027-05-29T09:15:00Z",
+          "duration": 15
+        },
+        {
+          "code": "06s",
+          "date_time_utc": "2027-05-29T13:00:00Z",
+          "duration": 20
+        },
+        {
+          "code": "07wu",
+          "date_time_utc": "2027-05-30T07:40:00Z",
+          "duration": 10
+        },
+        {
+          "code": "08r",
+          "date_time_utc": "2027-05-30T12:00:00Z",
+          "duration": 40
+        }
+      ],
+      "name": "Grand Prix of Italy"
+    },
+    {
+      "code": "09",
+      "events": [
+        {
+          "code": "01fp1",
+          "date_time_utc": "2027-06-11T08:45:00Z",
+          "duration": 45
+        },
+        {
+          "code": "02p",
+          "date_time_utc": "2027-06-11T13:00:00Z",
+          "duration": 60
+        },
+        {
+          "code": "03fp2",
+          "date_time_utc": "2027-06-12T08:10:00Z",
+          "duration": 30
+        },
+        {
+          "code": "04q1",
+          "date_time_utc": "2027-06-12T08:50:00Z",
+          "duration": 15
+        },
+        {
+          "code": "05q2",
+          "date_time_utc": "2027-06-12T09:15:00Z",
+          "duration": 15
+        },
+        {
+          "code": "06s",
+          "date_time_utc": "2027-06-12T13:00:00Z",
+          "duration": 20
+        },
+        {
+          "code": "07wu",
+          "date_time_utc": "2027-06-13T07:40:00Z",
+          "duration": 10
+        },
+        {
+          "code": "08r",
+          "date_time_utc": "2027-06-13T12:00:00Z",
+          "duration": 40
+        }
+      ],
+      "name": "Grand Prix of Catalonia"
+    },
+    {
+      "code": "10",
+      "events": [
+        {
+          "code": "01fp1",
+          "date_time_utc": "2027-06-25T08:45:00Z",
+          "duration": 45
+        },
+        {
+          "code": "02p",
+          "date_time_utc": "2027-06-25T13:00:00Z",
+          "duration": 60
+        },
+        {
+          "code": "03fp2",
+          "date_time_utc": "2027-06-26T08:10:00Z",
+          "duration": 30
+        },
+        {
+          "code": "04q1",
+          "date_time_utc": "2027-06-26T08:50:00Z",
+          "duration": 15
+        },
+        {
+          "code": "05q2",
+          "date_time_utc": "2027-06-26T09:15:00Z",
+          "duration": 15
+        },
+        {
+          "code": "06s",
+          "date_time_utc": "2027-06-26T13:00:00Z",
+          "duration": 20
+        },
+        {
+          "code": "07wu",
+          "date_time_utc": "2027-06-27T07:40:00Z",
+          "duration": 10
+        },
+        {
+          "code": "08r",
+          "date_time_utc": "2027-06-27T12:00:00Z",
+          "duration": 40
+        }
+      ],
+      "name": "Grand Prix of the Netherlands"
+    },
+    {
+      "code": "11",
+      "events": [
+        {
+          "code": "01fp1",
+          "date_time_utc": "2027-07-09T08:45:00Z",
+          "duration": 45
+        },
+        {
+          "code": "02p",
+          "date_time_utc": "2027-07-09T13:00:00Z",
+          "duration": 60
+        },
+        {
+          "code": "03fp2",
+          "date_time_utc": "2027-07-10T08:10:00Z",
+          "duration": 30
+        },
+        {
+          "code": "04q1",
+          "date_time_utc": "2027-07-10T08:50:00Z",
+          "duration": 15
+        },
+        {
+          "code": "05q2",
+          "date_time_utc": "2027-07-10T09:15:00Z",
+          "duration": 15
+        },
+        {
+          "code": "06s",
+          "date_time_utc": "2027-07-10T13:00:00Z",
+          "duration": 20
+        },
+        {
+          "code": "07wu",
+          "date_time_utc": "2027-07-11T07:40:00Z",
+          "duration": 10
+        },
+        {
+          "code": "08r",
+          "date_time_utc": "2027-07-11T12:00:00Z",
+          "duration": 40
+        }
+      ],
+      "name": "Grand Prix of Germany"
+    },
+    {
+      "code": "12",
+      "events": [
+        {
+          "code": "01fp1",
+          "date_time_utc": "2027-07-16T08:45:00Z",
+          "duration": 45
+        },
+        {
+          "code": "02p",
+          "date_time_utc": "2027-07-16T13:00:00Z",
+          "duration": 60
+        },
+        {
+          "code": "03fp2",
+          "date_time_utc": "2027-07-17T08:10:00Z",
+          "duration": 30
+        },
+        {
+          "code": "04q1",
+          "date_time_utc": "2027-07-17T08:50:00Z",
+          "duration": 15
+        },
+        {
+          "code": "05q2",
+          "date_time_utc": "2027-07-17T09:15:00Z",
+          "duration": 15
+        },
+        {
+          "code": "06s",
+          "date_time_utc": "2027-07-17T13:00:00Z",
+          "duration": 20
+        },
+        {
+          "code": "07wu",
+          "date_time_utc": "2027-07-18T07:40:00Z",
+          "duration": 10
+        },
+        {
+          "code": "08r",
+          "date_time_utc": "2027-07-18T12:00:00Z",
+          "duration": 40
+        }
+      ],
+      "name": "Grand Prix of Czechia"
+    },
+    {
+      "code": "13",
+      "events": [
+        {
+          "code": "01fp1",
+          "date_time_utc": "2027-08-13T09:45:00Z",
+          "duration": 45
+        },
+        {
+          "code": "02p",
+          "date_time_utc": "2027-08-13T14:00:00Z",
+          "duration": 60
+        },
+        {
+          "code": "03fp2",
+          "date_time_utc": "2027-08-14T09:10:00Z",
+          "duration": 30
+        },
+        {
+          "code": "04q1",
+          "date_time_utc": "2027-08-14T09:50:00Z",
+          "duration": 15
+        },
+        {
+          "code": "05q2",
+          "date_time_utc": "2027-08-14T10:15:00Z",
+          "duration": 15
+        },
+        {
+          "code": "06s",
+          "date_time_utc": "2027-08-14T14:00:00Z",
+          "duration": 20
+        },
+        {
+          "code": "07wu",
+          "date_time_utc": "2027-08-15T08:40:00Z",
+          "duration": 10
+        },
+        {
+          "code": "08r",
+          "date_time_utc": "2027-08-15T13:00:00Z",
+          "duration": 40
+        }
+      ],
+      "name": "Grand Prix of Great Britain"
+    },
+    {
+      "code": "14",
+      "events": [
+        {
+          "code": "01fp1",
+          "date_time_utc": "2027-08-27T08:45:00Z",
+          "duration": 45
+        },
+        {
+          "code": "02p",
+          "date_time_utc": "2027-08-27T13:00:00Z",
+          "duration": 60
+        },
+        {
+          "code": "03fp2",
+          "date_time_utc": "2027-08-28T08:10:00Z",
+          "duration": 30
+        },
+        {
+          "code": "04q1",
+          "date_time_utc": "2027-08-28T08:50:00Z",
+          "duration": 15
+        },
+        {
+          "code": "05q2",
+          "date_time_utc": "2027-08-28T09:15:00Z",
+          "duration": 15
+        },
+        {
+          "code": "06s",
+          "date_time_utc": "2027-08-28T13:00:00Z",
+          "duration": 20
+        },
+        {
+          "code": "07wu",
+          "date_time_utc": "2027-08-29T07:40:00Z",
+          "duration": 10
+        },
+        {
+          "code": "08r",
+          "date_time_utc": "2027-08-29T12:00:00Z",
+          "duration": 40
+        }
+      ],
+      "name": "Grand Prix of Austria"
+    },
+    {
+      "code": "15",
+      "events": [
+        {
+          "code": "01fp1",
+          "date_time_utc": "2027-09-10T08:45:00Z",
+          "duration": 45
+        },
+        {
+          "code": "02p",
+          "date_time_utc": "2027-09-10T13:00:00Z",
+          "duration": 60
+        },
+        {
+          "code": "03fp2",
+          "date_time_utc": "2027-09-11T08:10:00Z",
+          "duration": 30
+        },
+        {
+          "code": "04q1",
+          "date_time_utc": "2027-09-11T08:50:00Z",
+          "duration": 15
+        },
+        {
+          "code": "05q2",
+          "date_time_utc": "2027-09-11T09:15:00Z",
+          "duration": 15
+        },
+        {
+          "code": "06s",
+          "date_time_utc": "2027-09-11T13:00:00Z",
+          "duration": 20
+        },
+        {
+          "code": "07wu",
+          "date_time_utc": "2027-09-12T07:40:00Z",
+          "duration": 10
+        },
+        {
+          "code": "08r",
+          "date_time_utc": "2027-09-12T12:00:00Z",
+          "duration": 40
+        }
+      ],
+      "name": "Grand Prix of San Marino and the Rimini Riviera"
+    },
+    {
+      "code": "16",
+      "events": [
+        {
+          "code": "01fp1",
+          "date_time_utc": "2027-09-17T08:45:00Z",
+          "duration": 45
+        },
+        {
+          "code": "02p",
+          "date_time_utc": "2027-09-17T13:00:00Z",
+          "duration": 60
+        },
+        {
+          "code": "03fp2",
+          "date_time_utc": "2027-09-18T08:10:00Z",
+          "duration": 30
+        },
+        {
+          "code": "04q1",
+          "date_time_utc": "2027-09-18T08:50:00Z",
+          "duration": 15
+        },
+        {
+          "code": "05q2",
+          "date_time_utc": "2027-09-18T09:15:00Z",
+          "duration": 15
+        },
+        {
+          "code": "06s",
+          "date_time_utc": "2027-09-18T13:00:00Z",
+          "duration": 20
+        },
+        {
+          "code": "07wu",
+          "date_time_utc": "2027-09-19T07:40:00Z",
+          "duration": 10
+        },
+        {
+          "code": "08r",
+          "date_time_utc": "2027-09-19T12:00:00Z",
+          "duration": 40
+        }
+      ],
+      "name": "Grand Prix of Aragon"
+    },
+    {
+      "code": "17",
+      "events": [
+        {
+          "code": "01fp1",
+          "date_time_utc": "2027-10-01T09:45:00Z",
+          "duration": 45
+        },
+        {
+          "code": "02p",
+          "date_time_utc": "2027-10-01T14:00:00Z",
+          "duration": 60
+        },
+        {
+          "code": "03fp2",
+          "date_time_utc": "2027-10-02T09:10:00Z",
+          "duration": 30
+        },
+        {
+          "code": "04q1",
+          "date_time_utc": "2027-10-02T09:50:00Z",
+          "duration": 15
+        },
+        {
+          "code": "05q2",
+          "date_time_utc": "2027-10-02T10:15:00Z",
+          "duration": 15
+        },
+        {
+          "code": "06s",
+          "date_time_utc": "2027-10-02T14:00:00Z",
+          "duration": 20
+        },
+        {
+          "code": "07wu",
+          "date_time_utc": "2027-10-03T08:40:00Z",
+          "duration": 10
+        },
+        {
+          "code": "08r",
+          "date_time_utc": "2027-10-03T13:00:00Z",
+          "duration": 40
+        }
+      ],
+      "name": "Grand Prix of Portugal"
+    },
+    {
+      "code": "18",
+      "events": [
+        {
+          "code": "01fp1",
+          "date_time_utc": "2027-10-15T01:45:00Z",
+          "duration": 45
+        },
+        {
+          "code": "02p",
+          "date_time_utc": "2027-10-15T06:00:00Z",
+          "duration": 60
+        },
+        {
+          "code": "03fp2",
+          "date_time_utc": "2027-10-16T01:10:00Z",
+          "duration": 30
+        },
+        {
+          "code": "04q1",
+          "date_time_utc": "2027-10-16T01:50:00Z",
+          "duration": 15
+        },
+        {
+          "code": "05q2",
+          "date_time_utc": "2027-10-16T02:15:00Z",
+          "duration": 15
+        },
+        {
+          "code": "06s",
+          "date_time_utc": "2027-10-16T06:00:00Z",
+          "duration": 20
+        },
+        {
+          "code": "07wu",
+          "date_time_utc": "2027-10-17T00:40:00Z",
+          "duration": 10
+        },
+        {
+          "code": "08r",
+          "date_time_utc": "2027-10-17T05:00:00Z",
+          "duration": 40
+        }
+      ],
+      "name": "Grand Prix of Japan"
+    },
+    {
+      "code": "19",
+      "events": [
+        {
+          "code": "01fp1",
+          "date_time_utc": "2027-10-22T02:45:00Z",
+          "duration": 45
+        },
+        {
+          "code": "02p",
+          "date_time_utc": "2027-10-22T07:00:00Z",
+          "duration": 60
+        },
+        {
+          "code": "03fp2",
+          "date_time_utc": "2027-10-23T02:10:00Z",
+          "duration": 30
+        },
+        {
+          "code": "04q1",
+          "date_time_utc": "2027-10-23T02:50:00Z",
+          "duration": 15
+        },
+        {
+          "code": "05q2",
+          "date_time_utc": "2027-10-23T03:15:00Z",
+          "duration": 15
+        },
+        {
+          "code": "06s",
+          "date_time_utc": "2027-10-23T07:00:00Z",
+          "duration": 20
+        },
+        {
+          "code": "07wu",
+          "date_time_utc": "2027-10-24T01:40:00Z",
+          "duration": 10
+        },
+        {
+          "code": "08r",
+          "date_time_utc": "2027-10-24T06:00:00Z",
+          "duration": 40
+        }
+      ],
+      "name": "Grand Prix of Malaysia"
+    },
+    {
+      "code": "20",
+      "events": [
+        {
+          "code": "01fp1",
+          "date_time_utc": "2027-10-29T03:45:00Z",
+          "duration": 45
+        },
+        {
+          "code": "02p",
+          "date_time_utc": "2027-10-29T08:00:00Z",
+          "duration": 60
+        },
+        {
+          "code": "03fp2",
+          "date_time_utc": "2027-10-30T03:10:00Z",
+          "duration": 30
+        },
+        {
+          "code": "04q1",
+          "date_time_utc": "2027-10-30T03:50:00Z",
+          "duration": 15
+        },
+        {
+          "code": "05q2",
+          "date_time_utc": "2027-10-30T04:15:00Z",
+          "duration": 15
+        },
+        {
+          "code": "06s",
+          "date_time_utc": "2027-10-30T08:00:00Z",
+          "duration": 20
+        },
+        {
+          "code": "07wu",
+          "date_time_utc": "2027-10-31T02:40:00Z",
+          "duration": 10
+        },
+        {
+          "code": "08r",
+          "date_time_utc": "2027-10-31T07:00:00Z",
+          "duration": 40
+        }
+      ],
+      "name": "Grand Prix of Indonesia"
+    },
+    {
+      "code": "21",
+      "events": [
+        {
+          "code": "01fp1",
+          "date_time_utc": "2027-11-12T00:15:00Z",
+          "duration": 45
+        },
+        {
+          "code": "02p",
+          "date_time_utc": "2027-11-12T04:30:00Z",
+          "duration": 60
+        },
+        {
+          "code": "03fp2",
+          "date_time_utc": "2027-11-12T23:40:00Z",
+          "duration": 30
+        },
+        {
+          "code": "04q1",
+          "date_time_utc": "2027-11-13T00:20:00Z",
+          "duration": 15
+        },
+        {
+          "code": "05q2",
+          "date_time_utc": "2027-11-13T00:45:00Z",
+          "duration": 15
+        },
+        {
+          "code": "06s",
+          "date_time_utc": "2027-11-13T04:30:00Z",
+          "duration": 20
+        },
+        {
+          "code": "07wu",
+          "date_time_utc": "2027-11-13T23:10:00Z",
+          "duration": 10
+        },
+        {
+          "code": "08r",
+          "date_time_utc": "2027-11-14T03:30:00Z",
+          "duration": 40
+        }
+      ],
+      "name": "Red Bull Grand Prix of Australia"
+    },
+    {
+      "code": "22",
+      "events": [
+        {
+          "code": "01fp1",
+          "date_time_utc": "2027-11-26T09:45:00Z",
+          "duration": 45
+        },
+        {
+          "code": "02p",
+          "date_time_utc": "2027-11-26T14:00:00Z",
+          "duration": 60
+        },
+        {
+          "code": "03fp2",
+          "date_time_utc": "2027-11-27T09:10:00Z",
+          "duration": 30
+        },
+        {
+          "code": "04q1",
+          "date_time_utc": "2027-11-27T09:50:00Z",
+          "duration": 15
+        },
+        {
+          "code": "05q2",
+          "date_time_utc": "2027-11-27T10:15:00Z",
+          "duration": 15
+        },
+        {
+          "code": "06s",
+          "date_time_utc": "2027-11-27T14:00:00Z",
+          "duration": 20
+        },
+        {
+          "code": "07wu",
+          "date_time_utc": "2027-11-28T08:40:00Z",
+          "duration": 10
+        },
+        {
+          "code": "08r",
+          "date_time_utc": "2027-11-28T13:00:00Z",
+          "duration": 40
+        }
+      ],
+      "name": "Grand Prix of Valencia"
+    }
+  ],
+  "schema_version": 1,
+  "season_code": "2027",
+  "topic_code": "motogp"
+}

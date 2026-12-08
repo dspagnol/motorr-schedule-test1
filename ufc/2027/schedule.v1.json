@@ -1,0 +1,132 @@
+{
+  "event_name": {
+    "01epc": "Early-Preliminary Card",
+    "02pc": "Preliminary Card",
+    "03mc": "Main Card"
+  },
+  "rounds": [
+    {
+      "code": "20270116",
+      "events": [
+        {
+          "code": "02pc",
+          "date_time_utc": "2027-01-16T22:00:00Z"
+        },
+        {
+          "code": "03mc",
+          "date_time_utc": "2027-01-17T01:00:00Z"
+        }
+      ],
+      "name": "UFC Fight Night: Rodr\u00edguez vs. Garcia"
+    },
+    {
+      "code": "20270123",
+      "events": [
+        {
+          "code": "02pc",
+          "date_time_utc": "2027-01-23T22:00:00Z"
+        },
+        {
+          "code": "03mc",
+          "date_time_utc": "2027-01-24T01:00:00Z"
+        }
+      ],
+      "name": "UFC Fight Night: Bonfim vs. Brady"
+    },
+    {
+      "code": "20270130",
+      "events": [
+        {
+          "code": "01epc",
+          "date_time_utc": "2027-01-30T20:00:00Z"
+        },
+        {
+          "code": "02pc",
+          "date_time_utc": "2027-01-30T22:00:00Z"
+        },
+        {
+          "code": "03mc",
+          "date_time_utc": "2027-01-31T01:00:00Z"
+        }
+      ],
+      "name": "UFC 336: Van vs. Kape"
+    },
+    {
+      "code": "20270207",
+      "events": [
+        {
+          "code": "02pc",
+          "date_time_utc": "2027-02-07T22:00:00Z"
+        },
+        {
+          "code": "03mc",
+          "date_time_utc": "2027-02-08T01:00:00Z"
+        }
+      ],
+      "name": "UFC Fight Night: Salkilld vs. Saint Denis"
+    },
+    {
+      "code": "20270213",
+      "events": [
+        {
+          "code": "02pc",
+          "date_time_utc": "2027-02-13T22:00:00Z"
+        },
+        {
+          "code": "03mc",
+          "date_time_utc": "2027-02-14T01:00:00Z"
+        }
+      ],
+      "name": "UFC Fight Night: Pyfer vs. Nickal"
+    },
+    {
+      "code": "20270220",
+      "events": [
+        {
+          "code": "01epc",
+          "date_time_utc": "2027-02-20T20:00:00Z"
+        },
+        {
+          "code": "02pc",
+          "date_time_utc": "2027-02-20T22:00:00Z"
+        },
+        {
+          "code": "03mc",
+          "date_time_utc": "2027-02-21T01:00:00Z"
+        }
+      ],
+      "name": "UFC 337"
+    },
+    {
+      "code": "20270227",
+      "events": [
+        {
+          "code": "02pc",
+          "date_time_utc": "2027-02-27T22:00:00Z"
+        },
+        {
+          "code": "03mc",
+          "date_time_utc": "2027-02-28T01:00:00Z"
+        }
+      ],
+      "name": "UFC Fight Night 300"
+    },
+    {
+      "code": "20270306",
+      "events": [
+        {
+          "code": "02pc",
+          "date_time_utc": "2027-03-06T22:00:00Z"
+        },
+        {
+          "code": "03mc",
+          "date_time_utc": "2027-03-07T01:00:00Z"
+        }
+      ],
+      "name": "UFC Fight Night 301"
+    }
+  ],
+  "schema_version": 1,
+  "season_code": "2027",
+  "topic_code": "ufc"
+}
